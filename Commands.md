@@ -36,7 +36,7 @@ public class BookRoomCommand : Command
 In order to dispatch the newly created command you firstly need to implement an accompanying `ICommandHandler<BookRoomCommand>`:
 
 ```c#
-public BookRoomCommandHandler : ICommandHandler<BookRoomCommand>
+public class BookRoomCommandHandler : ICommandHandler<BookRoomCommand>
 {
     public async Task HandleAsync(BookRoomCommand command)
     {
