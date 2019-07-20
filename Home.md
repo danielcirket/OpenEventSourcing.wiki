@@ -5,7 +5,7 @@ Welcome to the OpenEventSourcing wiki!
     - [Serializers](Installation#serializers)
     - [Database provider](Installation#database-provider)
     - [Message bus provider](Installation#message-bus-provider)
-- Configuration
+- [Configuration](Configuration)
 - Commands
 - Events
 - Queries
