@@ -44,7 +44,7 @@ Adding commands will register all `IQueryHandler<TQuery, TResult>` implementatio
 
 In addition to discovering and registering all `IQueryHandler<TQuery, TResult>` implementations, `IQueryDispatcher` implementations will also be registered via their interface(s). Typically we'd expect you to only use one dispatcher, but we will register all that are discovered, allowing consumers flexibility. By default we supply a default query dispatcher implementation `QueryDispatcher`.
 
-## Adding projections
+### Adding projections
 
 In progress.
 
