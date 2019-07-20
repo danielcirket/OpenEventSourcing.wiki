@@ -12,7 +12,7 @@ public class RoomBookingQuery : IQuery<RoomBooking>
 }
 ```
 
-In order to dispatch the newly created query you firstly need to implement an accompanying `IQueryHandler<RoomBookingQuery, RoomBooking>`:
+In order to dispatch the newly created query you firstly need to implement an accompanying `IQueryHandler<TQuery, TQueryResult>`:
 
 ```c#
 public RoomBookingQueryHandler : IQueryHandler<RoomBookingQuery, RoomBooking>
