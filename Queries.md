@@ -24,7 +24,7 @@ In order to dispatch the newly created query you firstly need to implement an ac
 ```c#
 public class RoomBookingQueryHandler : IQueryHandler<RoomBookingQuery, RoomBooking>
 {
-    public async Task<RoomBooking> HandleAsync(RoomBookingQuery query)
+    public async Task<RoomBooking> RetrieveAsync(RoomBookingQuery query)
     {
         // <Your logic>
     }
