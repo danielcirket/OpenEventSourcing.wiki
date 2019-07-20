@@ -72,7 +72,7 @@ The current packages are all based on using EntityFrameworkCore, however you can
 public static IOpenEventSourcingBuilder AddAzureServiceBus(this IOpenEventSourcingBuilder builder, Action<ServiceBusOptions> optionsAction)
 ```
 
-Adding a message bus will register the appropriate services and implementation of `IEventBus` in order to send and receive messages through the selected provider.
+Adding a message bus will register the appropriate services and implementation of `IEventBus` in order to send and receive messages through the selected provider. No default provider is registered.
 
 ```c#
 public void ConfigureServices(IServiceCollection services)
