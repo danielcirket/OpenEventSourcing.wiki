@@ -34,7 +34,7 @@ public class RoomBooked : Event
 }
 ```
 
-In order to dispatch the newly created event you firstly need to implement an accompanying `IEventHandler<TEvent>`:
+Depending on your application requirements, you may be dispatching them to a message bus, then receiving the event to do further work asynchronously. In order to dispatch the newly created event you firstly need to implement an accompanying `IEventHandler<TEvent>`:
 
 ```c#
 public class RoomBookedEventHandler : IEventHandler<RoomBooked>
@@ -46,4 +46,12 @@ public class RoomBookedEventHandler : IEventHandler<RoomBooked>
 }
 ```
 
+With both a event and associated handler attached you will be able to dispatch events, typically when received via a message bus/broker/queue:
+
+```c#
+private async Task OnEventReceived(IEvent @event)
+{
+    await _eventDispatcher.DispatchAsync(@event);
+}
+```
 
