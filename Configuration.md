@@ -1,5 +1,3 @@
-## Configuration
-
 Within the `ConfigureServices` method of `Startup.cs` ([WebHost](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/web-host) e.g. ASP.NET Core) or `ConfigureServices` on the `HostBuilder` when using the [generic host](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host):
 
 ```c#
