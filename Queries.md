@@ -12,6 +12,13 @@ public class RoomBookingQuery : IQuery<RoomBooking>
 }
 ```
 
+```c#
+public class RoomBooking : IQueryResult
+{    
+    // <Your result properties>
+}
+```
+
 In order to dispatch the newly created query you firstly need to implement an accompanying `IQueryHandler<TQuery, TQueryResult>`:
 
 ```c#
