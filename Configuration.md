@@ -86,6 +86,11 @@ public void ConfigureServices(IServiceCollection services)
                     subscription.ForEvent<MyEvent>();
                     subscription.ForEvent<MyOtherEvent>();
                 });
+                options.AddSubscription(subscription =>
+                {
+                    subscription.UseName(/* ... */);
+                    subscription.ForEvent<OtherEvent>();
+                });
             });
 }
 ```
